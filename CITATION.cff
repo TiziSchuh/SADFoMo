@@ -1,0 +1,29 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: SADFoMo
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Tobias
+    family-names: Schuwerk
+    email: tobias.schuwerk@psy.lmu.de
+  - given-names: Nensy
+    family-names: Le
+    email: nensy.le@psy.lmu.de
+  - given-names: Tizian Maria Benedikt
+    family-names: Schuhbeck
+    email: t.schuhbeck@campus.lmu.de
+repository-code: 'https://github.com/TiziSchuh/SADFoMo'
+keywords:
+  - social phobia
+  - social anxiety disorder
+  - cognitive behavioral therapy
+  - formal modeling
+  - theory formalization
+license: Apache-2.0
+version: 0.1.0
+date-released: '2026-12-11'
