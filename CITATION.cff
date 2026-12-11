@@ -11,12 +11,12 @@ authors:
   - given-names: Tobias
     family-names: Schuwerk
     email: tobias.schuwerk@psy.lmu.de
-  - given-names: Nensy
-    family-names: Le
-    email: nensy.le@psy.lmu.de
   - given-names: Tizian Maria Benedikt
     family-names: Schuhbeck
     email: t.schuhbeck@campus.lmu.de
+  - given-names: Nensy
+    family-names: Le
+    email: nensy.le@psy.lmu.de
 repository-code: 'https://github.com/TiziSchuh/SADFoMo'
 keywords:
   - social phobia
